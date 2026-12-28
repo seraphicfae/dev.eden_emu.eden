@@ -9,7 +9,7 @@
 		<name>Eden Contributors</name>
 	</developer>
 	<description>
-		<p>Eden is an emulator for the Nintendo Switch and Nintendo Switch 2 consoles, derived from Yuzu and Sudachi.</p>
+		<p>Eden is an emulator for the Nintendo Switch console, derived from Yuzu and Sudachi.</p>
 		<p>Features:</p>
 		<ul>
 		    <li>Large list of compatible and working games.</li>
@@ -61,12 +61,12 @@
 		</screenshot>
 	</screenshots>
 	<releases>
-	    <release version="8bc56280e7" date="2026-12-23">
-			<url type="details">https://git.eden-emu.dev/eden-emu/eden/commit/8bc56280e7287cc887479d5a2821858e279c67d8</url>
+	    <release version="db6678994b" date="2026-12-26">
+			<url type="details">https://git.eden-emu.dev/eden-emu/eden/commit/db6678994b3e10eba37c7d7b39601c7224f966c1</url>
 			<description>
 			    <p>Changelog:</p>
 			</description>
-			<url type="details">https://git.eden-emu.dev/eden-emu/eden/compare/v0.2.1...8bc56280e7287cc887479d5a2821858e279c67d8</url>
+			<url type="details">https://git.eden-emu.dev/eden-emu/eden/compare/v0.2.1...db6678994b3e10eba37c7d7b39601c7224f966c1</url>
 		</release>
 		<release version="0.2.1" date="2026-06-01">
 			<url type="details">https://git.eden-emu.dev/eden-emu/eden/releases/tag/v0.2.1</url>
