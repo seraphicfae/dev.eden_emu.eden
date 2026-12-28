@@ -31,8 +31,8 @@
 	</keywords>
 	<icon type="stock">dev.eden_emu.eden</icon>
 	<branding>
-		<color type="primary" scheme_preference="light">#f3edc8</color>
-		<color type="primary" scheme_preference="dark">#4f40bf</color>
+		<color type="primary" scheme_preference="light">#c1f7ff</color>
+		<color type="primary" scheme_preference="dark">#003664</color>
 	</branding>
 	<content_rating type="oars-1.1">
         <content_attribute id="social-chat">moderate</content_attribute>
@@ -61,6 +61,13 @@
 		</screenshot>
 	</screenshots>
 	<releases>
+	    <release version="8bc56280e7" date="2026-12-23">
+			<url type="details">https://git.eden-emu.dev/eden-emu/eden/commit/8bc56280e7287cc887479d5a2821858e279c67d8</url>
+			<description>
+			    <p>Changelog:</p>
+			</description>
+			<url type="details">https://git.eden-emu.dev/eden-emu/eden/compare/v0.2.1...8bc56280e7287cc887479d5a2821858e279c67d8</url>
+		</release>
 		<release version="0.2.1" date="2026-06-01">
 			<url type="details">https://git.eden-emu.dev/eden-emu/eden/releases/tag/v0.2.1</url>
 			<description>
